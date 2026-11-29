@@ -19,7 +19,7 @@ Examples of my work in social media content creation, published newspaper articl
 - 2025: [Winning campaign for LSESU Women's Officer](https://www.instagram.com/lsesu.womensofficer?avpt=MWhqamNyZGdrcDlrcw==)
 
 **LSE Students’ Union Pole Fitness Club**
-- 2024/25: Managed accounts whilst President posting informative content on Instagram and relatable, trending, and funny content on TikTok. I launched the club's TikTok account and built up engagement from zero to roughly 300k views.
+- 2024/25: Managed accounts whilst President posting informative content on Instagram and relatable, trending, and funny content on TikTok. I launched the club's TikTok account and built up engagement from zero to roughly 300k views, including some viral content.
   - [Instagram](https://www.instagram.com/lsepolefitness/)
   - [TikTok](https://www.tiktok.com/@lsesu.pole.fitness?_r=1&_t=ZN-9BoxwBKVFOY)
 
